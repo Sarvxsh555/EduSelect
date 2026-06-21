@@ -1,0 +1,20 @@
+Could not load featured colleges Error [PrismaClientInitializationError]: 
+Invalid `prisma.college.findMany()` invocation:
+
+
+Can't reach database server at `ep-flat-flower-aqolppg2.c-8.us-east-1.aws.neon.tech:5432`
+
+Please make sure your database server is running at `ep-flat-flower-aqolppg2.c-8.us-east-1.aws.neon.tech:5432`.
+    at async getFeaturedColleges (src\services\college-service.ts:41:20)
+    at async HomePage (src\app\page.tsx:26:28)
+  39 |
+  40 | export async function getFeaturedColleges(): Promise<College[]> {
+> 41 |   const colleges = await prisma.college.findMany({
+     |                    ^
+  42 |     orderBy: [{ rating: "desc" }, { averagePackage: "desc" }],
+  43 |     take: 6,
+  44 |   }); {
+  clientVersion: '6.19.3',
+  errorCode: undefined,
+  retryable: undefined
+}

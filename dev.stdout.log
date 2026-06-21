@@ -1,10 +1,25 @@
 
 > eduselect@1.0.0 dev
-> next dev
+> next dev -p 3001
 
    ▲ Next.js 15.5.18
-   - Local:        http://localhost:3000
-   - Network:      http://192.168.41.219:3000
+   - Local:        http://localhost:3001
+   - Network:      http://10.119.57.96:3001
+   - Environments: .env.local, .env
 
  ✓ Starting...
- ✓ Ready in 1911ms
+ ✓ Ready in 3.6s
+ ○ Compiling /middleware ...
+ ✓ Compiled /middleware in 877ms (221 modules)
+ ○ Compiling / ...
+ ✓ Compiled / in 4.8s (2067 modules)
+prisma:error 
+Invalid `prisma.college.findMany()` invocation:
+
+
+Can't reach database server at `ep-flat-flower-aqolppg2.c-8.us-east-1.aws.neon.tech:5432`
+
+Please make sure your database server is running at `ep-flat-flower-aqolppg2.c-8.us-east-1.aws.neon.tech:5432`.
+ GET / 200 in 10889ms
+ GET / 200 in 278ms
+[?25h
